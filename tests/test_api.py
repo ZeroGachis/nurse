@@ -80,7 +80,7 @@ class TestNurse(TestCase):
             def name(self) -> str:
                 return "Leroy Jenkins"
 
-        with pytest.raises(nurse.ServiceNotFound):
+        with pytest.raises(nurse.ServiceNotFound, match="User"):
             nurse.get(User)
 
     def test_must_serve_either_a_singleton_or_a_factory(self):
