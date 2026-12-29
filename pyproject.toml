@@ -9,7 +9,7 @@ homepage = "https://github.com/ZeroGachis/nurse"
 keywords = ["dependency", "injection"]
 
 [tool.poetry.dependencies]
-python = "~3.13"
+python = ">=3.13,<4.0"
 
 [tool.poetry.group.dev.dependencies]
 pytest = "^9.0"
