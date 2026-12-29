@@ -44,5 +44,5 @@ def get[T](interface: type[T]) -> T:
     key = interface.__qualname__
     service_factory = ServiceCatalog.get_instance().services.get(key)
     if service_factory is None:
-        raise ServiceNotFound(f"No service exists for '{interface.__class__}'")
+        raise ServiceNotFound(f"No service exists for '{key}'")
     return service_factory()
